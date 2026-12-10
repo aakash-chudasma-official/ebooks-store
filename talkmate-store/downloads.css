@@ -1,0 +1,13 @@
+.store-link { color: #264d82; font-weight: 700; }
+.download-panel { display: grid; grid-template-columns: minmax(160px, 260px) minmax(0, 1fr); gap: clamp(24px, 5vw, 60px); align-items: center; margin: 32px 0 0; padding: clamp(20px, 4vw, 44px); background: #f4f8ff; border: 1px solid #dce6f5; border-radius: 24px; }
+.download-art .media { margin: 0; }
+.download-panel h1 { margin: 0; font-size: clamp(1.8rem, 4vw, 3.25rem); line-height: 1.12; }
+.download-panel p { margin: 14px 0 22px; color: #475569; }
+.download-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.download-actions a { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 15px; border-radius: 10px; background: #173867; color: #fff; font-weight: 700; }
+.download-actions a:hover { background: #22508d; }
+.download-actions a:focus-visible, .store-link:focus-visible { outline: 3px solid #1b70c9; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .download-panel { grid-template-columns: minmax(0, 1fr); }
+  .download-art { width: min(100%, 250px); }
+}
