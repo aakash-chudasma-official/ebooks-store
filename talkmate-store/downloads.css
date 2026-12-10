@@ -8,6 +8,21 @@
 .download-actions a:hover { background: #22508d; }
 .download-actions a:focus-visible, .store-link:focus-visible { outline: 3px solid #1b70c9; outline-offset: 3px; }
 @media (max-width: 600px) {
-  .download-panel { grid-template-columns: minmax(0, 1fr); }
-  .download-art { width: min(100%, 250px); }
+  .download-panel {
+    grid-template-columns: minmax(0, 1fr);
+    text-align: center;
+  }
+
+  .download-art {
+    justify-self: center;
+    width: min(100%, 250px);
+  }
+
+  .download-actions {
+    justify-content: center;
+  }
+
+  .download-actions a {
+    justify-content: center;
+  }
 }
