@@ -1,0 +1,44 @@
+body { background: #f4f7fc; color: #152646; }
+
+.site-header, .hero, footer {
+  background: #fff;
+  color: #152646;
+}
+
+.site-header { border-color: #e1e8f2; }
+.site-header a { color: #174fbf; }
+.site-header .brand { color: #152646; }
+
+.hero h1, .introduction h2, .prompt h3, .price strong {
+  font-family: system-ui, sans-serif;
+}
+
+.hero h1 {
+  color: #152646;
+  font-size: clamp(2.25rem, 4.5vw, 4.25rem);
+  line-height: 1.08;
+}
+
+.hero p, .price span, footer { color: #465773; }
+
+.button { background: #1d58cf; color: #fff; }
+.button:hover { background: #1747aa; }
+.button:focus-visible { outline-color: #1d58cf; }
+
+.prompt { background: #fff; border-color: #dce6f4; }
+footer { border-top: 1px solid #e1e8f2; }
+
+/* The original Reverse Psychology preview has its own layout. */
+.reverse-psychology-preview {
+  --paper: #f4f7fc;
+  --ink: #152646;
+  --line: #dce6f4;
+  --muted: #465773;
+}
+
+.reverse-psychology-preview .hero h1 span { color: inherit; }
+.reverse-psychology-preview .price b { font-family: system-ui, sans-serif; }
+.reverse-psychology-preview .site-header a { border-bottom-color: #dce6f4; }
+.reverse-psychology-preview .paper { background: #fff; border-color: #dce6f4; }
+.reverse-psychology-preview .takeaway { background: #e8f0ff; }
+.reverse-psychology-preview li span { color: #174fbf; }
